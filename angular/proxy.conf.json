@@ -1,6 +1,6 @@
 {
   "/api/**": {
-    "target": "https://kaspian-pes.online/api",
+    "target": "https://kaspian-pes.space/api",
     "secure": false,
     "logLevel":"debug",
     "changeOrigin": true,

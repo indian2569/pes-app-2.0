@@ -11,9 +11,9 @@ info:
   version: "1.0"
 externalDocs:
   description: Find out more
-  url: http://kapian-pes.online
+  url: http://kaspian-pes.space
 servers:
-  - url: http://kapian-pes.online/
+  - url: http://kaspian-pes.space/
 tags:
   - name: Authentication
     description: Authentication 

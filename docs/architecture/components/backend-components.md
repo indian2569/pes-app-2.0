@@ -25,7 +25,7 @@ The backend follows a classic monolithic architecture with one main `ApiControll
 
 - **Class**: `sk.kaspian.pes.controller.ApiController`
 - **Pattern**: Single REST controller implementing all domain endpoints
-- **Annotations**: `@RestController`, `@CrossOrigin(origins = {"http://localhost:4200", "https://kaspian-pes.online"})`
+- **Annotations**: `@RestController`, `@CrossOrigin(origins = {"http://localhost:4200", "https://kaspian-pes.space"})`
 
 ### Service Layer Architecture
 

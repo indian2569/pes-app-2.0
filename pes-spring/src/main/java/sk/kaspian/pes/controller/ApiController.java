@@ -32,7 +32,7 @@ import java.util.*;
 
 @RestController
 @Timed
-@CrossOrigin(origins = {"http://localhost:4200", "https://kaspian-pes.online"})
+@CrossOrigin(origins = {"http://localhost:4200", "https://kaspian-pes.space"})
 public class ApiController implements ApiApi {
 
     private final EntryService entryService;
